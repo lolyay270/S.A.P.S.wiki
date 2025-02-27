@@ -1,7 +1,7 @@
 Welcome to the Saps wiki!
 
 Our team is:
-Christian
-Jenna
-Josh
-Rohan
+- Christian
+- Jenna
+- Josh
+- Rohan
