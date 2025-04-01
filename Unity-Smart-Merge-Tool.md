@@ -5,7 +5,7 @@ When merging two branches because of Unity saving things in a specific way, we h
 
 ### Setting up the merge tool
 
-You will need to do this every time you clone the repo as it doesn't save into GitHub unfortunately. Inside of the main directory of the repo. In our case `GTS/`. You need to open the .git folder. If that folder is hidden you need to select `View` in File Explorer, and enable `Hidden items`. Once done you need to find the `.config` or `config` file and at the bottom of it you need to insert these lines underneath everything else already there.
+You will need to do this every time you clone the repo as it doesn't save into GitHub unfortunately. Inside of the main directory of the repo. In our case `SAPS/`. You need to open the .git folder. If that folder is hidden you need to select `View` in File Explorer, and enable `Hidden items`. Once done you need to find the `.config` or `config` file and at the bottom of it you need to insert these lines underneath everything else already there.
 ```
 [merge]
 	tool = unityyamlmerge
