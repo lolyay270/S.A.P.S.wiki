@@ -6,7 +6,7 @@ Our team is:
 - Josh
 - Rohan
 - Mike
-_ Amber
+- Amber
 
 ## Development Progress
 [Roadmap](Road-Map)
